@@ -24,3 +24,7 @@ Used Pivot Tables, Pivot Charts, and interactive dashboards to generate actionab
 
 ## Project Type
 Data Analytics | Excel Dashboard
+
+## Dashboard Preview
+
+![E-Commerce Sales Dashboard](ecommerce dashboard.png)
